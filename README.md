@@ -1,16 +1,27 @@
-# Chess Arrows+
+# Chess Arrows+ (chess.com)      <img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/de97de25-c381-4e74-bf6f-fd700d36a6fc" />
+
 
 A browser extension (Firefox, Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers) that numbers the arrows you draw on chess.com boards in the
 order you drew them, with customisable colours, thickness and number styling.
+
 
 ## Features
 
 - Numbers every arrow in drawing order
 - Number position (start / middle / head), size, weight, font and background shape
-- Custom arrow colour, optional gradient by arrow count, adjustable arrow thickness
-- Hold **CTRL** while drawing for alternative arrows (inverted colours); they are
-  remembered per position, across moves and when the board is flipped
-- Turn everything off with one switch to get chess.com's default arrows back
+- Custom arrow colour, optional gradient by arrow count
+- Adjustable arrow thickness
+- Hold **CTRL** while drawing for alternative arrows (inverted colours)
+- Toggles for numbers, arrow/number colours, gradients and the whole extension
+<img width="406.5" height="408.5" alt="pasted-image-1797092622103" src="https://github.com/user-attachments/assets/66bb8262-4d43-4b70-b0ed-84217572f452" />
+<img width="405" height="405" alt="image" src="https://github.com/user-attachments/assets/e9925a1f-ae0a-43ed-af2a-d39b44bcff22" />
+<img width="329" height="599" alt="image" src="https://github.com/user-attachments/assets/8c620ba7-dcf2-4cd0-9591-6c4c2fc660eb" />
+<img width="323" height="590" alt="pasted-image-1797092829797" src="https://github.com/user-attachments/assets/6ab3e64c-7591-488b-87cd-e83768c89a52" />
+
+
+
+
+
 
 ## Install
 
@@ -28,6 +39,7 @@ unzipped folder. (Loading the repo folder directly also works but shows a harmle
 **Safari:** not supported directly; Apple's converter (`xcrun safari-web-extension-converter`) can wrap this folder.
 
 ## Usage
+<img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/46078879-c591-4bee-8ea2-e3f520e81fd8" />
 
 Draw arrows on a chess.com board with the right mouse button as usual. Click the
 extension icon to change colours, number style and arrow thickness.
