@@ -8,8 +8,6 @@
   const PRESETS = ['#ff9800', '#e53935', '#ec407a', '#ab47bc', '#5c6bc0', '#29b6f6',
                    '#26a69a', '#66bb6a', '#d4e157', '#ffffff', '#9e9e9e', '#000000'];
 
-  const GITHUB_URL = 'https://github.com/herbivoric/Chess-Arrows-Plus';
-
   let s = { ...DEFAULTS };
   let alt = false;
 
@@ -349,7 +347,7 @@
   });
   window.addEventListener('blur', () => setAlt(false));
 
-  $('#gh').href = GITHUB_URL;
+  $('#gh').href = https://github.com/herbivoric/Chess-Arrows-Plus-for-chess.com;
   $('#reset').addEventListener('click', () => setMany({ ...DEFAULTS, boardBg: s.boardBg, nativeArrow: s.nativeArrow }));
 
   load().then((stored) => {
