@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "Chess Arrows+",
+  "version": "1.4.0",
+  "description": "Numbers the arrows you draw on chess.com boards in the order you drew them, with customisable colours, thickness and number styling.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.chess.com/*"
+      ],
+      "js": [
+        "shared.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/cinzel.woff2",
+        "fonts/grotesk.woff2"
+      ],
+      "matches": [
+        "*://*.chess.com/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Chess Arrows+",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chess-arrows-plus@herbivoric",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

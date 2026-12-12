@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Chess Arrows+</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="hint">Hold CTRL for alternative arrows</div>
+  <div id="preview"><svg id="pvsvg" width="320" height="120" viewBox="0 0 320 120"></svg></div>
+
+  <section class="panel">
+    <div class="hd">general</div>
+    <div class="bd">
+      <label class="row"><span>enabled</span><input type="checkbox" data-key="enabled"></label>
+      <label class="row gated"><span>show numbers</span><input type="checkbox" data-key="showNumbers"></label>
+    </div>
+  </section>
+
+  <section class="panel gated">
+    <div class="hd">arrows</div>
+    <div class="bd">
+      <label class="row"><span>custom arrow colour</span><input type="checkbox" data-key="recolor"></label>
+      <div id="arrowOpts">
+        <div class="cblock" data-pal="arrowColor">
+          <div class="clabel">colour</div>
+          <div class="pal"></div>
+        </div>
+        <label class="row"><span>gradient by count</span><input type="checkbox" data-key="gradient"></label>
+        <div id="gradOpts">
+          <div class="cblock" data-pal="gradientEnd">
+            <div class="clabel">end colour</div>
+            <div class="pal"></div>
+          </div>
+          <div class="sblock">
+            <div class="clabel">gradient multiplier</div>
+            <span class="range"><input type="range" min="2" max="16" step="1" data-key="gradientSteps"><output data-out="gradientSteps"></output></span>
+          </div>
+        </div>
+        <div class="sblock">
+          <div class="clabel">arrow thickness</div>
+          <span class="range"><input type="range" min="50" max="200" step="5" data-key="arrowThickness"><output data-out="arrowThickness" data-unit="%"></output></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel gated numgated">
+    <div class="hd">numbers</div>
+    <div class="bd">
+      <div class="row"><span>position</span>
+        <div class="seg" data-key="position">
+          <button type="button" data-v="start">start</button>
+          <button type="button" data-v="middle">middle</button>
+          <button type="button" data-v="head">head</button>
+        </div>
+      </div>
+      <div class="row"><span>size</span>
+        <span class="range"><input type="range" min="10" max="48" step="1" data-key="size"><output data-out="size"></output></span>
+      </div>
+      <div class="row"><span>thickness</span>
+        <span class="range"><input type="range" min="300" max="900" step="100" data-key="weight"><output data-out="weight"></output></span>
+      </div>
+      <div class="row"><span>font</span>
+        <div class="seg fonts" data-key="font">
+          <button type="button" data-v="sans" title="sans-serif">123</button>
+          <button type="button" data-v="cinzel" title="cinzel">123</button>
+          <button type="button" data-v="grotesk" title="grotesk">123</button>
+        </div>
+      </div>
+      <label class="row"><span>automatic text colour</span><input type="checkbox" data-key="autoText"></label>
+      <div class="row" id="textColorRow"><span>text colour</span><button type="button" class="sw" data-color-key="textColor"></button></div>
+    </div>
+    <div class="bd bgwrap merged">
+      <div class="rows">
+        <div class="row"><span>shape</span>
+          <div class="seg shapes" data-key="bgShape">
+            <button type="button" data-v="none" title="none"><i class="ic ic-none"></i></button>
+            <button type="button" data-v="square" title="square"><i class="ic ic-square"></i></button>
+            <button type="button" data-v="rounded" title="rounded"><i class="ic ic-rounded"></i></button>
+            <button type="button" data-v="circle" title="circle"><i class="ic ic-circle"></i></button>
+          </div>
+        </div>
+        <div class="row"><span>colour</span>
+          <div class="cols">
+            <button type="button" class="sw" data-bgcol="#000000" style="background:#000000"></button>
+            <button type="button" class="sw" data-bgcol="#ffffff" style="background:#ffffff"></button>
+            <button type="button" class="sw" data-bgcol="#3a3f4b" style="background:#3a3f4b"></button>
+            <button type="button" class="sw" data-bgcol="#e53935" style="background:#e53935"></button>
+            <button type="button" class="sw" data-bgcol="#1e88e5" style="background:#1e88e5"></button>
+            <button type="button" class="sw" data-bgcol="#43a047" style="background:#43a047"></button>
+            <button type="button" class="sw tile-arrow" data-bgcol="arrow" title="same as arrow"></button>
+            <button type="button" class="sw custom" data-color-key="bgColor" title="custom">+</button>
+          </div>
+        </div>
+        <div class="row"><span>opacity</span>
+          <span class="range"><input type="range" min="0" max="100" step="5" data-key="bgOpacity"><output data-out="bgOpacity" data-unit="%"></output></span>
+        </div>
+      </div>
+      <div id="pv0"><div class="badge">0</div></div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <a id="gh" href="#" target="_blank" rel="noopener" title="star on github!">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>star on github!</span>
+    </a>
+    <button id="reset" type="button" class="gated">reset</button>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

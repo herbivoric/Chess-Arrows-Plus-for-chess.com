@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Packaged builds
+*.zip
+*.xpi
+web-ext-artifacts/
+dist/
+build/
+
+# Node tooling (if you ever add linting / web-ext)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Secrets / local config
+.env
+*.pem
+*.key
