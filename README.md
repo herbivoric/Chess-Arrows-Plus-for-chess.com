@@ -1,4 +1,4 @@
-# Chess Arrows+ (chess.com)      <img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/de97de25-c381-4e74-bf6f-fd700d36a6fc" />
+# Chess Arrows+ (chess.com)      <img width="64" height="64" alt="chessarrows" src="https://github.com/user-attachments/assets/de97de25-c381-4e74-bf6f-fd700d36a6fc" />
 
 **NOTE:**
 *For now doesn't have a market page so download is manual, is going to be released to markets very soon*
@@ -32,8 +32,8 @@ Download the zip for your browser from the
 [Releases](https://github.com/herbivoric/Chess-Arrows-Plus/releases) page, or build it yourself with `./build.sh`
 (outputs to `dist/`).
 
-**Firefox (128 or newer):** open `about:debugging#/runtime/this-firefox`, click
-**Load Temporary Add-on...** and select `manifest.json`. For a permanent install use the signed `.xpi`.
+**Firefox (128 or newer):** open `about:debugging#/runtime/this-firefox`(paste in search bar), click
+**Load Temporary Add-on...** and select `manifest.json`. ~~For a permanent install use the signed `.xpi`.~~
 
 **Chrome, Edge, Brave, Opera, Vivaldi, Arc:** unzip `chess-arrows-plus-chromium.zip`, open
 `chrome://extensions` (or `edge://extensions`), enable **Developer mode**, click **Load unpacked** and select the
@@ -42,10 +42,12 @@ unzipped folder. (Loading the repo folder directly also works but shows a harmle
 **Safari:** not supported directly; Apple's converter (`xcrun safari-web-extension-converter`) can wrap this folder.
 
 ## Usage
-<img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/46078879-c591-4bee-8ea2-e3f520e81fd8" />
+<img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/46078879-c591-4bee-8ea2-e3f520e81fd8" /> 
 
 Draw arrows on a chess.com board with the right mouse button as usual, hold *Control* key while drawing for alternative arrows. Click the
-extension icon to change colours, number style and arrow thickness.
+extension icon to change colours, number style and arrow thickness
+
+Useful for teachers, demonstrations, coordination, planning out your moves
 
 ## Project structure
 
