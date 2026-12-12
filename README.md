@@ -1,5 +1,8 @@
 # Chess Arrows+ (chess.com)      <img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/de97de25-c381-4e74-bf6f-fd700d36a6fc" />
 
+**NOTE:**
+*For now doesn't have a market page so download is manual, is going to be released to markets very soon*
+
 
 A browser extension (Firefox, Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers) that numbers the arrows you draw on chess.com boards in the
 order you drew them, with customisable colours, thickness and number styling.
@@ -41,7 +44,7 @@ unzipped folder. (Loading the repo folder directly also works but shows a harmle
 ## Usage
 <img width="128" height="128" alt="chessarrows" src="https://github.com/user-attachments/assets/46078879-c591-4bee-8ea2-e3f520e81fd8" />
 
-Draw arrows on a chess.com board with the right mouse button as usual. Click the
+Draw arrows on a chess.com board with the right mouse button as usual, hold *Control* key while drawing for alternative arrows. Click the
 extension icon to change colours, number style and arrow thickness.
 
 ## Project structure
