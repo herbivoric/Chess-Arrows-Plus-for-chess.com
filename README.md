@@ -1,7 +1,7 @@
 # Chess Arrows+ (chess.com)      <img width="64" height="64" alt="chessarrows" src="https://github.com/user-attachments/assets/de97de25-c381-4e74-bf6f-fd700d36a6fc" />
 
 >***NOTE:***
->*For now has [Edge](https://microsoftedge.microsoft.com/addons/detail/chess-arrows/dddhpeehbldiheoijbjdbdaooooofcmm) and [Firefox](https://addons.mozilla.org/firefox/addon/chess-arrows/) links so for other browsers download is manual, is going to be released to other markets very soon*
+>*For now has [Edge](https://microsoftedge.microsoft.com/addons/detail/chess-arrows/dddhpeehbldiheoijbjdbdaooooofcmm) and [Firefox](https://addons.mozilla.org/firefox/addon/chess-arrows/) links so for the other browsers download is manual, is going to be released to other markets very soon*
 
 
 A browser extension (Firefox, Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers) that numbers the arrows you draw on chess.com boards in the
