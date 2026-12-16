@@ -29,7 +29,7 @@ order you drew them, with customisable colours, thickness and number styling.
 ## Install
  - ***[Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/chess-arrows/dddhpeehbldiheoijbjdbdaooooofcmm) link***
  - ***[Firefox](https://addons.mozilla.org/firefox/addon/chess-arrows/) link***
->🡓 But for other browsers 🡓
+>🡓 But for the other browsers 🡓
 
 Download the zip for your browser from the
 [Releases](https://github.com/herbivoric/Chess-Arrows-Plus/releases) page, or build it yourself with `./build.sh`
